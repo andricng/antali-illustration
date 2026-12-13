@@ -1,0 +1,6 @@
+interface:
+  display_name: "Antali Illustration"
+  short_description: "Absurd, clean inline illustrations for English articles, starring Xiaohei"
+  default_prompt: "Use $antali-illustration to design and generate a few absurd Xiaohei illustrations for this English article."
+policy:
+  allow_implicit_invocation: true
